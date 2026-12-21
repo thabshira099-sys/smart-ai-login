@@ -18,7 +18,7 @@ The project is designed to demonstrate frontend development skills, including co
 - React.js
 - TypeScript
 - Tailwind CSS
-- REST API integration (if implemented)
+- REST API integration 
 
 ### Project Objective
 To develop a user-friendly authentication interface while practising modern frontend development concepts and API communication.
