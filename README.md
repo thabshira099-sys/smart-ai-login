@@ -1,3 +1,7 @@
+<img width="1857" height="947" alt="Screenshot 2026-12-21 114926" src="https://github.com/user-attachments/assets/5848a284-1ce0-4d91-a40d-831c2ab4287f" />
+<img width="1913" height="902" alt="Screenshot 2026-12-21 114954" src="https://github.com/user-attachments/assets/f4bceeda-a5a7-4c04-8387-6867528927aa" />
+<img width="1902" height="931" alt="Screenshot 2026-12-21 114945" src="https://github.com/user-attachments/assets/77b50851-e916-4edb-b033-51281a36501a" />
+
 ## Smart AI – Login & Authentication Project
 
 Smart AI is a modern, responsive login application built using **Next.js, TypeScript and Tailwind CSS**. It features a clean and user-friendly interface with a focus on providing a smooth user authentication experience.
