@@ -1,6 +1,6 @@
 <img width="1857" height="947" alt="Screenshot 2026-12-21 114926" src="https://github.com/user-attachments/assets/5848a284-1ce0-4d91-a40d-831c2ab4287f" />
-<img width="1913" height="902" alt="Screenshot 2026-12-21 114954" src="https://github.com/user-attachments/assets/f4bceeda-a5a7-4c04-8387-6867528927aa" />
 <img width="1902" height="931" alt="Screenshot 2026-12-21 114945" src="https://github.com/user-attachments/assets/77b50851-e916-4edb-b033-51281a36501a" />
+<img width="1913" height="902" alt="Screenshot 2026-12-21 114954" src="https://github.com/user-attachments/assets/f4bceeda-a5a7-4c04-8387-6867528927aa" />
 
 ## Smart AI – Login & Authentication Project
 
