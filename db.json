@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "username": "hi",
+      "email": "hi@gmail.com",
+      "password": "123456",
+      "id": "VAT0eoe"
+    },
+    {
+      "username": "hello",
+      "email": "hello@gmail.com",
+      "password": "123456",
+      "id": "nXnzGJd"
+    },
+    {
+      "username": "thabshira",
+      "email": "thabshira099@gmail.com",
+      "password": "123456",
+      "id": "w219fx1"
+    },
+    {
+      "username": "arfeena",
+      "email": "arfi@gmail.com",
+      "password": "123456",
+      "id": "RjwEIyN"
+    }
+  ]
+}
